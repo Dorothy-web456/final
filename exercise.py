@@ -39,7 +39,8 @@ class Doctor:
 
 # Creating an object from the Doctor class
 # we put the phone number on quotes becasue it starts with a "+" 
-Doctor1 = Doctor("Dr. Casta","Cardiology", "Njeru Hospital","MD98765", 12, "+256700123456" )
+Doctor1 = Doctor("Dr. Casta","Cardiology", "Njeru Hospital","MD98765", 12, "casta@gmail.com", "+256700123456" )
+print(Doctor1.email)
 
 class Book:
     def __init__(self, title, author, isbn, publisher, year_published, genre, pages):
